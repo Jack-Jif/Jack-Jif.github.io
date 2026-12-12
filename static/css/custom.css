@@ -1,31 +1,119 @@
-body {
-  background-color: #f8fafc;
-  color: #334155;
+/* 集中调整常用颜色和字号 */
+:root {
+  --page-bg: #f8fafc;          /* 页面背景 */
+  --text-color: #334155;        /* 正文颜色 */
+  --heading-color: #1e293b;     /* 标题颜色 */
+  --link-color: #2563eb;        /* 链接颜色 */
+  --link-hover-color: #1d4ed8;  /* 鼠标悬停时的链接颜色 */
+  --quote-color: #64748b;       /* 引用文字颜色 */
+  --accent-color: #2563eb;      /* 引用框等强调色 */
+
+  --font-body: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC",
+               "Source Han Sans SC", sans-serif;
+  --body-size: 17px;            /* 正文基础字号 */
+  --body-line-height: 1.9;       /* 正文行距 */
 }
 
-a {
-  color: #2563eb;
+/* 页面整体 */
+body.avenir {
+  background-color: var(--page-bg);
+  color: var(--text-color);
+  font-family: var(--font-body) !important;
+  font-size: var(--body-size) !important;
+  line-height: 1.8 !important;
 }
 
-a:hover {
-  color: #1d4ed8;
+/* 文章正文 */
+body.avenir main {
+  color: var(--text-color);
+  font-family: var(--font-body) !important;
+  font-size: var(--body-size) !important;
+  line-height: var(--body-line-height) !important;
 }
 
-h1,
-h2,
-h3,
-h4 {
-  color: #1e293b;
+body.avenir main p,
+body.avenir main li {
+  font-family: var(--font-body) !important;
+  font-size: var(--body-size) !important;
+  line-height: var(--body-line-height) !important;
 }
 
-article img {
+body.avenir main p {
+  margin-bottom: 1.2em;
+}
+
+/* 标题 */
+body.avenir main h1,
+body.avenir main h2,
+body.avenir main h3,
+body.avenir main h4 {
+  color: var(--heading-color);
+  font-family: var(--font-body) !important;
+  font-weight: 700;
+  line-height: 1.4 !important;
+}
+
+body.avenir main h1 {
+  font-size: 32px !important;
+}
+
+body.avenir main h2 {
+  font-size: 26px !important;
+}
+
+body.avenir main h3 {
+  font-size: 21px !important;
+}
+
+body.avenir main h4 {
+  font-size: 18px !important;
+}
+
+/* 链接 */
+body.avenir a {
+  color: var(--link-color);
+}
+
+body.avenir a:hover {
+  color: var(--link-hover-color);
+}
+
+/* 图片 */
+body.avenir main img {
   max-width: 100%;
   height: auto;
   border-radius: 8px;
 }
 
-blockquote {
-  border-left: 4px solid #2563eb;
+/* 引用块 */
+body.avenir main blockquote {
+  border-left: 4px solid var(--accent-color);
   padding-left: 1rem;
-  color: #64748b;
+  color: var(--quote-color);
+}
+
+/* 代码块 */
+body.avenir main pre {
+  overflow-x: auto;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/* 手机屏幕 */
+@media (max-width: 600px) {
+  :root {
+    --body-size: 16px;
+  }
+
+  body.avenir main h1 {
+    font-size: 28px !important;
+  }
+
+  body.avenir main h2 {
+    font-size: 23px !important;
+  }
+
+  body.avenir main h3 {
+    font-size: 19px !important;
+  }
 }

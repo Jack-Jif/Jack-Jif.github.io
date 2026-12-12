@@ -3,7 +3,7 @@ date = '2026-09-19T20:08:07+08:00'
 lastmod = '2026-09-19T20:08:07+08:00'
 draft = false
 title = '关于我'
-
+featured_image = "/images/header.jpg"
 +++
 
 你好，我是一名编程业余爱好者。

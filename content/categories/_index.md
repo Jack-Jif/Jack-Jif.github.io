@@ -4,5 +4,5 @@ draft = false
 title = '文章分类'
 
 description = '按主题浏览文章'
-
+featured_image = "/images/header.jpg"
 +++
